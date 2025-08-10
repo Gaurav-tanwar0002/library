@@ -1,0 +1,181 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+header {
+    background-color: #a10e0e;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #ffcc00;
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.main-nav li {
+    margin: 0 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.left-sidebar {
+    width: 20%;
+    background-color: #ffffff;
+    padding: 10px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    display: inline;
+    margin: 0 10px;
+}
+.left sidebar {
+        width: 190px;
+    }
+    
+    .box {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        overflow: hidden;
+        text-align: left;
+    
+    }
+    .box-header {
+        background-color: #ffa366;
+        font-weight: bold;
+        padding: 06px;
+        font-size: 16px;
+    }
+    .box-content {
+        padding: 06px;
+        font-size: 14px;
+
+    }
+    .box-content a {
+        color: #003366;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .box-content a:hover {
+        text-decoration: underline;
+    }
+    .box-content p {
+        margin: 4px 0;
+        font-weight: bold;
+
+    }
+    .highlight-link {
+        font-weight: bold;
+        color: #006600;
+    }
+.right-sidebar {
+    width: 260px;
+    padding: 5px;
+    float: right ; /* Places it on the right side */
+    margin-left: 20px; /* Space from main content */
+    position: absolute; /* Keeps it in place */
+    top: 0;
+    right: 0;
+    margin-top: 345px;
+    /* Adjust height as needed */
+}
+.minister-card {
+    border: 1px solid #bfbfbf;
+    border-radius: 8px;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 50px;
+    background-color: #fff;
+    box-shadow: 0px 0px 4px rgba(0,0,0,0.1);
+}
+
+.minister-card img {
+    width: 130px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+.gold-frame {
+    border: 3px solid gold;
+    padding: 2px;
+    background-color: #fff;
+}
+
+.minister-card h3 {
+    font-size: 15px;
+    font-weight: bold;
+    color: #003366;
+    margin: 5px 0 4px;
+}
+
+.minister-card p {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 6px;
+}
+
+.minister-card a {
+    font-size: 13px;
+    color: #003366;
+    text-decoration: none;
+}
+
+.minister-card a:hover {
+    text-decoration: underline;
+}
+.center-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    margin-top: 340px;
+
+}
+.feedback-section {
+                
+    margin: 30px auto;     /* Center it horizontally */
+     padding: 10px;
+    background-color: #ffa366; /* Optional: light background */
+    border: 1px solid #dedede;    /* Optional: border */
+    border-radius:30px;        /* Optional: rounded corners */
+     max-width: 300px;
+    text-align:center; /* left the text */
+    margin-top: -299px;
+    }
+   
